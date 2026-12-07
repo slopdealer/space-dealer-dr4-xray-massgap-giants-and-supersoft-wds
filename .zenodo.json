@@ -1,0 +1,31 @@
+{
+  "title": "All-Sky Gaia DR4 and eROSITA eRASS1 Census of Quiescent X-Ray Lower-Mass-Gap Red Giants, Galactic-Halo Compact Binaries, and Nearby Supersoft Ultra-Hot White Dwarfs (Space Dealer Study AS-045)",
+  "upload_type": "dataset",
+  "description": "Two-track all-sky Gaia DR4 + eROSITA eRASS1 + 66-month EpochPhotometry investigation of (Track A) 3,812 clean dark-companion AstroSpectroSB1 and Orbital binaries (41/1,993 = 2.06% Western-hemisphere eRASS1 rate; 51 deeply vetted with Bondi-Hoyle wind-accretion vs. RS CVn coronal saturation modeling, TESS, GALEX, Chandra/5XMM, and 66-month Gaia DR4 photometry) and (Track B) 100.0% all-sky 12,085 nearby blue white dwarfs (d <= 250 pc; 61/6,158 Western-hemisphere eRASS1 matches -> 54 real WDs proving an HR_12 = -0.50 spectral knife-edge with 92.3% supersoft purity vs. 80.8% hard coronal-companion contamination, 6.0x ultramassive M_WD >= 1.0 M_sun supersoft enrichment, and brand-new eRASS1-only variable 0.99 M_sun DA WD J140456-7844 and resolved DB+dMe archetype WD J054007-6518). Includes Gold 12 Sky-Atlas catalog, Track A and Track B audit tables, three 300-DPI figures, LF-normalized SHA-256 manifest, and standalone pure-stdlib verify_as045.py (16/16 PASS).",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "eROSITA",
+    "eRASS1",
+    "lower mass gap",
+    "neutron stars",
+    "black holes",
+    "symbiotic X-ray binaries",
+    "Bondi-Hoyle accretion",
+    "white dwarfs",
+    "supersoft X-ray sources",
+    "TESS",
+    "GALEX",
+    "Chandra",
+    "XMM-Newton"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-07"
+}

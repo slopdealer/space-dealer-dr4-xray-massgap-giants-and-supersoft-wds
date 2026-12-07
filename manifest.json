@@ -1,0 +1,56 @@
+{
+  "study_id": "AS-045",
+  "slug": "space-dealer-dr4-xray-massgap-giants-and-supersoft-wds",
+  "version": "1.0.0",
+  "date": "2026-12-07",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "license": "MIT",
+  "line_endings": "LF",
+  "file_count": 11,
+  "files": {
+    ".zenodo.json": {
+      "bytes": 1782,
+      "sha256": "b91abb432d824dab917976cd97c96122caefce5bb889151462e4ff64757e2b5b"
+    },
+    "CITATION.cff": {
+      "bytes": 697,
+      "sha256": "63c93c97e08e49e7a09b39ce316f62c482528477c980fa5113cf415bc200fa6e"
+    },
+    "figures/fig1_xray_massgap_giants_and_supersoft_wd_hardness.png": {
+      "bytes": 1000765,
+      "sha256": "9509e9a0737c123c000a45856f0cc83420d80facc4ea4600dd874d309327c97a"
+    },
+    "figures/fig2_live_gaia66m_tess_quiescence_and_wd_sed.png": {
+      "bytes": 1453990,
+      "sha256": "725d39a2060787b828e303990042ef5e9b73bbf98b3042cd68fa8ede083ad6c7"
+    },
+    "figures/gold12_xray_massgap_wd_cutout_sheet.png": {
+      "bytes": 2298006,
+      "sha256": "ea954488332948712562e195b3a8e85f77107f8f160beceb28f748a0d2c56866"
+    },
+    "LICENSE": {
+      "bytes": 1138,
+      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+    },
+    "README.md": {
+      "bytes": 11147,
+      "sha256": "419f08812014e706e623d98e35d42b951d97627687d472869769e13e8b77bcf3"
+    },
+    "tables/as045_track_a_xray_compact_giants.csv": {
+      "bytes": 19409,
+      "sha256": "9a9580d880e51b2dfdd7bf246c1147024bcbd994debf171ab77d03a65cb234b2"
+    },
+    "tables/as045_track_b_supersoft_wd_erass1_audit.csv": {
+      "bytes": 25848,
+      "sha256": "54e0073cd71604d9e6a5767d067d9c4b425a3d13c37be72d6ec3a1af95ae2cb6"
+    },
+    "tables/gold12_xray_massgap_and_supersoft_wds.csv": {
+      "bytes": 9969,
+      "sha256": "7879c2cf47422d8a02b29d8fed26963fb1da824f0b50c7f99925fed608372b23"
+    },
+    "verify_as045.py": {
+      "bytes": 21276,
+      "sha256": "e2367d8b57c44239eec9a3595e36c92cbc71f39dae099c0a645e46a48af68022"
+    }
+  }
+}

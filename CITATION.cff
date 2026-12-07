@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this catalog, verification suite, or figures, please cite this dataset."
+type: dataset
+title: "All-Sky Gaia DR4 and eROSITA eRASS1 Census of Quiescent X-Ray Lower-Mass-Gap Red Giants, Galactic-Halo Compact Binaries, and Nearby Supersoft Ultra-Hot White Dwarfs (Space Dealer Study AS-045)"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: "MIT"
+authors:
+  - family-names: "Russell"
+    given-names: "Sean"
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+keywords:
+  - "Gaia DR4"
+  - "eROSITA eRASS1"
+  - "lower mass gap"
+  - "compact binaries"
+  - "supersoft white dwarfs"
+  - "TESS"
+  - "Chandra"
+  - "XMM-Newton"
