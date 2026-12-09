@@ -104,7 +104,7 @@ def sha256_file(path: Path) -> str:
 
 def iter_text_files() -> list[Path]:
     out = []
-    for p in sorted(PACK_DIR.rglob("*")):
+    for p in sorted([q for q in PACK_DIR.rglob("*") if ".git" not in q.parts]):
         if not p.is_file():
             continue
         if p.suffix.lower() in TEXT_SUFFIXES:

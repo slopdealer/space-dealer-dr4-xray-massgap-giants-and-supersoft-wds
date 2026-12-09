@@ -53,8 +53,8 @@
       "sha256": "52b324ec10152563fd9972fcc2ccca73affb87c852feb3fc8d0e87f5dc054656"
     },
     "verify_as045.py": {
-      "bytes": 21276,
-      "sha256": "e2367d8b57c44239eec9a3595e36c92cbc71f39dae099c0a645e46a48af68022"
+      "bytes": 21314,
+      "sha256": "4c738e63032ddfeb63520c16fbffc3850085e85a001da7a829053e44baf3e873"
     }
   }
 }
