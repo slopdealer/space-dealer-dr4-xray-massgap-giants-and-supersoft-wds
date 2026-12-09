@@ -16,6 +16,14 @@
       "bytes": 697,
       "sha256": "63c93c97e08e49e7a09b39ce316f62c482528477c980fa5113cf415bc200fa6e"
     },
+    "LICENSE": {
+      "bytes": 1138,
+      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+    },
+    "README.md": {
+      "bytes": 15032,
+      "sha256": "98ed6bb133a74c2e4817b7b442c3a35346419dd3eeb8314cc80c378070a444ae"
+    },
     "figures/fig1_xray_massgap_giants_and_supersoft_wd_hardness.png": {
       "bytes": 1000765,
       "sha256": "9509e9a0737c123c000a45856f0cc83420d80facc4ea4600dd874d309327c97a"
@@ -28,14 +36,6 @@
       "bytes": 2298006,
       "sha256": "ea954488332948712562e195b3a8e85f77107f8f160beceb28f748a0d2c56866"
     },
-    "LICENSE": {
-      "bytes": 1138,
-      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
-    },
-    "README.md": {
-      "bytes": 11147,
-      "sha256": "419f08812014e706e623d98e35d42b951d97627687d472869769e13e8b77bcf3"
-    },
     "tables/as045_track_a_xray_compact_giants.csv": {
       "bytes": 19409,
       "sha256": "9a9580d880e51b2dfdd7bf246c1147024bcbd994debf171ab77d03a65cb234b2"
@@ -47,6 +47,10 @@
     "tables/gold12_xray_massgap_and_supersoft_wds.csv": {
       "bytes": 9969,
       "sha256": "7879c2cf47422d8a02b29d8fed26963fb1da824f0b50c7f99925fed608372b23"
+    },
+    "tables/prior_identifications_20261209.csv": {
+      "bytes": 2176,
+      "sha256": "52b324ec10152563fd9972fcc2ccca73affb87c852feb3fc8d0e87f5dc054656"
     },
     "verify_as045.py": {
       "bytes": 21276,

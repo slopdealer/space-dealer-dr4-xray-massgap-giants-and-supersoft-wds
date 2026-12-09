@@ -1,0 +1,12 @@
+gaia_dr4_source_id,name_in_study,simbad_identifier,simbad_type,simbad_references,match_arcsec,status_original,status_now,note,named_in_original_text_as,also_reported_in_earlier_study
+3201709827802584576,WD J044307.16-034649.80,RX J0443.1-0346,white dwarf,41,0.36,Gold Discovery,Known Object (Independent Recovery),"Already in the literature as ROSAT X-ray hot massive DA white dwarf RX J0443.1-0346 (SIMBAD: RX J0443.1-0346, 41 references). This row is an independent recovery, not a new discovery.",RX J0443.1-0346,
+5779908502946006784,WD J153545.31-772444.14,1RXS J153545.2-772439,white dwarf,27,0.9,Gold Discovery,Known Object (Independent Recovery),"Already in the literature as ROSAT X-ray hot ultramassive DA white dwarf, spectrophotometric standard (SIMBAD: 1RXS J153545.2-772439, 27 references). This row is an independent recovery, not a new discovery.",1RXS J153545.2-772439,
+3332449083268903296,WD J062052.24+132430.42,1RXS J062052.2+132436,white dwarf,23,0.76,Gold Discovery,Known Object (Independent Recovery),"Already in the literature as hot DA Hyades white dwarf and ROSAT X-ray source 1RXS J062052.2+132436 (SIMBAD: 1RXS J062052.2+132436, 23 references). This row is an independent recovery, not a new discovery.",,
+5340501497118839424,HD 94909 (V526 Car),HD 94909,blue supergiant,77,0.13,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as HD 94909 (blue supergiant, 77 references).",HD 94909,
+4660085867450146560,WD J054007.06-651807.95,GALEX J054007.0-651807,white dwarf,6,1.43,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as GALEX J054007.0-651807 (white dwarf, 6 references).",,
+5786150018139363712,WD J140456.92-784426.77,Gaia DR3 5786150018139363712,white dwarf,5,0.19,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as Gaia DR3 5786150018139363712 (white dwarf, 5 references).",,
+6450739165730115840,Gaia DR4 6450739165730115840,UCAC4 136-177694,spectroscopic binary,3,0.15,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as UCAC4 136-177694 (spectroscopic binary, 3 references).",,AS-028
+4056423030066677760,,,,,,,,,,AS-028
+5660095678639895680,,,,,,,,,,AS-021
+6083573995128594944,,,,,,,,,,AS-028
+6725668646642074368,,,,,,,,,,AS-028
