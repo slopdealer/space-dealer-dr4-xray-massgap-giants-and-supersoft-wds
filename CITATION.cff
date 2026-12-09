@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this catalog, verification suite, or figures, please cite this dataset."
 type: dataset
-title: "All-Sky Gaia DR4 and eROSITA eRASS1 Census of Quiescent X-Ray Lower-Mass-Gap Red Giants, Galactic-Halo Compact Binaries, and Nearby Supersoft Ultra-Hot White Dwarfs (Space Dealer Study AS-045)"
+title: "eROSITA X-Ray Sources Among Gaia DR4 Binaries with Unseen Companions, and X-Ray Hardness of Nearby Hot White Dwarfs (AS-045)"
 version: "1.0.0"
 date-released: "2026-12-07"
 license: "MIT"
