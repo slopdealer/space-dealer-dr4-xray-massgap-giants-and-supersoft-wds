@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this catalog, verification suite, or figures, please cite this dataset."
 type: dataset
 title: "eROSITA X-Ray Sources Among Gaia DR4 Binaries with Unseen Companions, and X-Ray Hardness of Nearby Hot White Dwarfs (AS-045)"
-version: "1.0.0"
-date-released: "2026-12-07"
+version: "1.1.0"
+date-released: "2026-12-09"
 license: "MIT"
 authors:
   - family-names: "Russell"

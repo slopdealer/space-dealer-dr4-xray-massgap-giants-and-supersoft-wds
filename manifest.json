@@ -9,12 +9,12 @@
   "file_count": 11,
   "files": {
     ".zenodo.json": {
-      "bytes": 1704,
-      "sha256": "bea7009dc84033fd0401e217a13b064df54594dd530dc9e6c71b1068902329a4"
+      "bytes": 1785,
+      "sha256": "eb34e2763b12da880172e46483f32ef2f2c2c6d6cdf9c014185f849929a9a6b5"
     },
     "CITATION.cff": {
       "bytes": 629,
-      "sha256": "1594c5bf5211a0c26a82f72946bc74374c12bc1e05997d8291a2b6d220001c56"
+      "sha256": "48e25cb6d3f0ef999523f111d1d455493c41e9fe1c9524680968234ed8128bc1"
     },
     "LICENSE": {
       "bytes": 1138,
