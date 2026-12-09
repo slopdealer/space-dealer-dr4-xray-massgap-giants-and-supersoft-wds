@@ -8,6 +8,8 @@
 
 > **Correction notice (9 December 2026).** 3 objects are relabelled after a SIMBAD re-check; prior designations are credited for 4 catalogued objects; 5 cross-references to earlier studies are added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Standard checks notice (9 December 2026).** 2 objects are relabelled after standard astronomical checks; notes are added for 3 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 This publication pack archives all catalogs, figures, SHA-256 checksums, and standalone pure-Python-stdlib verification checks (`verify_as045.py`, `16 / 16 PASS`) for **Space Dealer Study AS-045**, a two-track all-sky Gaia DR4 + eROSITA `eRASS1` + 66-month `EpochPhotometry` investigation covering:
@@ -92,3 +94,15 @@ Objects also reported in an earlier study of this programme:
 - `6083573995128594944`: first reported in AS-028 (https://slopdealer.com/research/papers/as-028/).
 - `6450739165730115840`: first reported in AS-028 (https://slopdealer.com/research/papers/as-028/).
 - `6725668646642074368`: first reported in AS-028 (https://slopdealer.com/research/papers/as-028/).
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 5 objects of this study are affected: **2** are now listed as independent recoveries of objects in a published catalogue; for **3** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `5334064917361871104` | Gaia DR4 5334064917361871104 | **Known Object (Independent Recovery)** (was Gold Discovery) | This star is in the Mueller-Horn et al. (2026, A&A 709, A62) catalogue of Gaia DR3 dormant compact-object binary candidates (red giant sample), which infers a companion of 1.69 (+2.59, -1.02) solar masses from the Gaia DR3 velocity scatter. |
+| `5660095678639895680` | Gaia DR4 5660095678639895680 | **Known Object (Independent Recovery)** (was Gold Discovery) | First reported in AS-021; log(L_X/L_bol) = -3.68 is below the giant's own coronal saturation level, and the earlier 5.8x figure compared it with a twin main-sequence benchmark. This star is in the Mueller-Horn et al. (2026, A&A 709, A62) catalogue of Gaia DR3 dormant compact-object binary candidates (red giant sample), which infers a companion of 2.23 (+1.78, -0.99) solar masses from the Gaia DR3 velocity scatter. |
+| `4189125046835748352` | Gaia DR4 4189125046835748352 | Unchanged: Under Review (No Velocity Constraint) | No usable Gaia radial velocity (expected S/N 2.3), so the halo label rests on an unknown velocity; the orbit fails the parallax-significance cut (S/N 14.0, needs 22.5). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 14.0 against 22.5 needed), so it is a lower-confidence orbit. |
+| `5340501497118839424` | HD 94909 (V526 Car) | Unchanged: Gold Discovery | Chini et al. (2012, MNRAS 424, 1925) already classified it as a double-lined binary; the eRASS1 match is not secure (likelihood 7.3, three Gaia sources closer to the X-ray position). The eRASS1 detection likelihood is 7.3, below the reliability floor of 8, and no other X-ray catalogue confirms it and 3 Gaia source(s) lie closer to the X-ray position, so the X-ray detection is not secure. |
+| `6716767722058692736` | Gaia DR4 6716767722058692736 | Unchanged: Gold Discovery | The X-ray match is not secure: detection likelihood 6.2, offset 2.3 sigma, and one Gaia source closer to the X-ray position. The eRASS1 detection likelihood is 6.2, below the reliability floor of 8, and no other X-ray catalogue confirms it and 1 Gaia source(s) lie closer to the X-ray position, so the X-ray detection is not secure. |
