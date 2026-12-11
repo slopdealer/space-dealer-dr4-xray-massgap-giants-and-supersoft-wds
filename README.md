@@ -1,5 +1,7 @@
 # eROSITA X-Ray Sources Among Gaia DR4 Binaries with Unseen Companions, and X-Ray Hardness of Nearby Hot White Dwarfs (AS-045)
 
+Zenodo DOI (latest version): [10.5281/zenodo.24955481](https://doi.org/10.5281/zenodo.24955481)
+
 > **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Space Dealer Study AS-045** | **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia) | **Date:** 2026-12-07 | **License:** MIT
