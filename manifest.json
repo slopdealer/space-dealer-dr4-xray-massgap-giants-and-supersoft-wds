@@ -21,8 +21,8 @@
       "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
     },
     "README.md": {
-      "bytes": 20501,
-      "sha256": "d78b2964ec2aaea3577ce1d21dc8292c424a9951b045024fd45bd1b313c5ccea"
+      "bytes": 20807,
+      "sha256": "83c233da26128b4dd8641c57e205fd76c632b98787ead05b2e764b616579b6ef"
     },
     "figures/fig1_xray_massgap_giants_and_supersoft_wd_hardness.png": {
       "bytes": 1000765,
@@ -45,8 +45,8 @@
       "sha256": "54e0073cd71604d9e6a5767d067d9c4b425a3d13c37be72d6ec3a1af95ae2cb6"
     },
     "tables/gold12_xray_massgap_and_supersoft_wds.csv": {
-      "bytes": 9969,
-      "sha256": "7879c2cf47422d8a02b29d8fed26963fb1da824f0b50c7f99925fed608372b23"
+      "bytes": 10306,
+      "sha256": "ca78f8598507dbe8a6c48cb773d1c9667265b9c28bf918eae595e6f20de357e1"
     },
     "tables/prior_identifications_20261209.csv": {
       "bytes": 2176,
