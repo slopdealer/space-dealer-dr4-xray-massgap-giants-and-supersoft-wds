@@ -9,20 +9,20 @@
   "file_count": 11,
   "files": {
     ".zenodo.json": {
-      "bytes": 1785,
-      "sha256": "eb34e2763b12da880172e46483f32ef2f2c2c6d6cdf9c014185f849929a9a6b5"
+      "bytes": 1747,
+      "sha256": "9750bf2ac5fadf8684ecd26352e7172671ca88346f41705a6a91d6454b40bd93"
     },
     "CITATION.cff": {
       "bytes": 629,
-      "sha256": "48e25cb6d3f0ef999523f111d1d455493c41e9fe1c9524680968234ed8128bc1"
+      "sha256": "a98996471fc062a1c6477d3b15925cb0ad236a2eae4b07d2bee747ad4e2fd2e7"
     },
     "LICENSE": {
       "bytes": 1138,
       "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
     },
     "README.md": {
-      "bytes": 18654,
-      "sha256": "58f255f977fae4ebeed4636386deac031527e170367b1bd39c2dd26c3b4deb6d"
+      "bytes": 20501,
+      "sha256": "d78b2964ec2aaea3577ce1d21dc8292c424a9951b045024fd45bd1b313c5ccea"
     },
     "figures/fig1_xray_massgap_giants_and_supersoft_wd_hardness.png": {
       "bytes": 1000765,

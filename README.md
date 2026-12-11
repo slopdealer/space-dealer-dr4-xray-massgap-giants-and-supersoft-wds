@@ -10,6 +10,8 @@
 
 > **Standard checks notice (9 December 2026).** 2 objects are relabelled after standard astronomical checks; notes are added for 3 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 2 objects get a correction or a credit to earlier catalogue entries, with their status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `tables/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Abstract
 
 This publication pack archives all catalogs, figures, SHA-256 checksums, and standalone pure-Python-stdlib verification checks (`verify_as045.py`, `16 / 16 PASS`) for **Space Dealer Study AS-045**, a two-track all-sky Gaia DR4 + eROSITA `eRASS1` + 66-month `EpochPhotometry` investigation covering:
@@ -106,3 +108,15 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | `4189125046835748352` | Gaia DR4 4189125046835748352 | Unchanged: Under Review (No Velocity Constraint) | No usable Gaia radial velocity (expected S/N 2.3), so the halo label rests on an unknown velocity; the orbit fails the parallax-significance cut (S/N 14.0, needs 22.5). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 14.0 against 22.5 needed), so it is a lower-confidence orbit. |
 | `5340501497118839424` | HD 94909 (V526 Car) | Unchanged: Gold Discovery | Chini et al. (2012, MNRAS 424, 1925) already classified it as a double-lined binary; the eRASS1 match is not secure (likelihood 7.3, three Gaia sources closer to the X-ray position). The eRASS1 detection likelihood is 7.3, below the reliability floor of 8, and no other X-ray catalogue confirms it and 3 Gaia source(s) lie closer to the X-ray position, so the X-ray detection is not secure. |
 | `6716767722058692736` | Gaia DR4 6716767722058692736 | Unchanged: Gold Discovery | The X-ray match is not secure: detection likelihood 6.2, offset 2.3 sigma, and one Gaia source closer to the X-ray position. The eRASS1 detection likelihood is 6.2, below the reliability floor of 8, and no other X-ray catalogue confirms it and 1 Gaia source(s) lie closer to the X-ray position, so the X-ray detection is not secure. |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 2 objects get a correction or a credit to earlier catalogue entries, with their status unchanged.
+
+Machine-readable copy: `tables/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `5786150018139363712` | WD J140456.92-784426.77 | Gold Discovery | The DA type given earlier came from a hydrogen-atmosphere fit alone. Garcia-Zamora et al. (2025) predict a helium (DB) atmosphere from the Gaia XP spectrum. The mass is about 1.0 solar mass with either atmosphere (0.99 for hydrogen, 1.04 for helium; Gentile Fusillo et al. 2021). A spectrum would settle the type. The X-ray detection and the variability are unaffected. |
+| `5340501497118839424` | HD 94909 (V526 Car) | Gold Discovery | Also a catalogued alpha Cygni variable (V526 Car in the GCVS, period 17.03 days), a runaway star with a bow shock (Carretero-Castrillo et al. 2025, 2026), and the primary of the wide visual pair HJ 4387 (companion at 15 arcsec, too wide to cause the Gaia orbit). |
+

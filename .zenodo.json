@@ -1,7 +1,7 @@
 {
   "title": "eROSITA X-Ray Sources Among Gaia DR4 Binaries with Unseen Companions, and X-Ray Hardness of Nearby Hot White Dwarfs (AS-045)",
   "upload_type": "dataset",
-  "description": "We match Gaia DR4 binaries with unseen companions of 1.5 solar masses or more against the eROSITA eRASS1 catalogue and detect about 2 percent of them. The detected giants have X-ray to optical ratios typical of active giant binaries, so the X-rays do not require accretion onto a neutron star or black hole, and two of the matches are not secure. Among 61 eRASS1 detections of nearby blue white dwarfs, the hottest emit only very soft X-rays while harder sources mostly trace red dwarf companions or blends, as ROSAT showed in the 1990s. Three featured white dwarfs, the binaries HD 94909 and UCAC4 136-177694, and the X-ray source of WD J054007 were already known; WD J140456.92-784426.77 is an X-ray detection of a massive white dwarf not reported before. Version 1.1.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-045/",
+  "description": "We match Gaia DR4 binaries with unseen companions of 1.5 solar masses or more against the eROSITA eRASS1 catalogue and detect about 2 percent of them. The detected giants have X-ray to optical ratios typical of active giant binaries, so the X-rays do not require accretion onto a neutron star or black hole, and two of the matches are not secure. Among 61 eRASS1 detections of nearby blue white dwarfs, the hottest emit only very soft X-rays while harder sources mostly trace red dwarf companions or blends, as ROSAT showed in the 1990s. Three featured white dwarfs, the binaries HD 94909 and UCAC4 136-177694, and the X-ray source of WD J054007 were already known; WD J140456.92-784426.77 is an X-ray detection of a massive white dwarf not reported before. Version 1.2.0 (2026-12-11) adds a catalogue audit notice: 2 objects get a correction or a credit to earlier catalogue entries, with their status unchanged. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-045/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -26,6 +26,6 @@
   ],
   "license": "MIT",
   "access_right": "open",
-  "version": "1.1.0",
-  "publication_date": "2026-12-09"
+  "version": "1.2.0",
+  "publication_date": "2026-12-11"
 }
